@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>سعر الذهب حسب الدولة</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header class="hero">
+      <h1>حاسبة سعر الذهب (غلّة يومية)</h1>
+      <p class="subtitle">اختر الدولة للحصول على سعر الغرام بعملتها المحلية</p>
+    </header>
+
+    <section class="controls">
+      <label for="country">اختر الدولة / العملة:</label>
+      <select id="country" aria-label="اختيار العملة">
+        <!-- أمثلة شائعة؛ يمكنك إضافة أو تعديل -->
+        <option value="USD">الولايات المتحدة — USD</option>
+        <option value="EUR">الاتحاد الأوروبي — EUR</option>
+        <option value="EGP">مصر — EGP</option>
+        <option value="GBP">المملكة المتحدة — GBP</option>
+        <option value="SAR">السعودية — SAR</option>
+        <option value="AED">الإمارات — AED</option>
+        <option value="INR">الهند — INR</option>
+        <option value="PKR">باكستان — PKR</option>
+        <option value="TRY">تركيا — TRY</option>
+        <option value="JPY">اليابان — JPY</option>
+      </select>
+
+      <div class="btns">
+        <button id="homeBtn" class="btn">الصفحة الرئيسية</button>
+        <button id="refreshBtn" class="btn">إعادة تحميل السعر</button>
+        <button id="resetBtn" class="btn ghost">إعادة (Reset)</button>
+      </div>
+    </section>
+
+    <section class="results" aria-live="polite">
+      <div class="tile">
+        <h3>سعر أونصة الذهب (USD)</h3>
+        <div id="ouncePrice">--</div>
+      </div>
+
+      <div class="tile">
+        <h3>سعر الغرام (USD)</h3>
+        <div id="gramPriceUSD">--</div>
+      </div>
+
+      <div class="tile">
+        <h3>سعر الغرام بالعملة المحلية</h3>
+        <div id="gramPriceLocal">--</div>
+      </div>
+
+      <p id="note" class="note">تحديث آخر: --</p>
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <footer class="foot">
+      <small>مصدر أسعار الذهب: Gold API — مصدر أسعار الصرف: exchangerate.host</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
